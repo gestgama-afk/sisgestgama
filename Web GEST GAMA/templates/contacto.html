@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Contacto – GEST GAMA{% endblock %}
+{% block content %}
+<div class="container text-center">
+  <h2 class="fw-bold text-white mb-4">Contáctanos</h2>
+
+  <!-- Botón directo a WhatsApp -->
+  <a href="https://wa.me/573223402808?text=Hola%20👋%20quiero%20más%20información%20sobre%20GEST%20GAMA" 
+     class="btn btn-success btn-pro px-4 py-3" target="_blank">
+    <i class="fab fa-whatsapp"></i> Enviar mensaje por WhatsApp
+  </a>
+
+  <!-- Datos de contacto extra -->
+  <div class="mt-5 text-white">
+    <p><i class="fa fa-envelope text-primary"></i> gestgama@gmail.com</p>
+    <p><i class="fa fa-phone text-primary"></i> +57 322 340 2808</p>
+    <p><i class="fab fa-whatsapp text-primary"></i>
+      <a href="https://wa.me/573223402808" class="text-decoration-none text-white" target="_blank">
+        WhatsApp Directo
+      </a>
+    </p>
+  </div>
+</div>
+{% endblock %}
